@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espaço Único Cabelo & Cia | Salão de Beleza em Bragança Paulista</title>
+<meta name="description" content="Espaço Único, salão de beleza no Jardim Recreio, Bragança Paulista. Cabelo, unhas, sobrancelhas, maquiagem e Dia da Noiva. Há mais de 10 anos cuidando de você.">
+<meta property="og:title" content="Espaço Único | Salão de Beleza em Bragança Paulista">
+<meta property="og:description" content="Cabelo, unhas, sobrancelhas, maquiagem e Dia da Noiva no Jardim Recreio.">
+<meta name="theme-color" content="#F7F2E8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F2E8;
+  --bg-2:#EFE7D6;
+  --paper:#FFFDF8;
+  --ink:#14120F;
+  --ink-2:#6A6157;
+  --line:#E3D8C3;
+  --clay:#9A7634;
+  --clay-dark:#7A5C24;
+  --sage:#8C7443;
+  --radius:18px;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Manrope",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(36px,6vw,56px)}
+h2 em,h1 em{font-style:italic;color:var(--clay);background:linear-gradient(120deg,#C49C52,#8A6728);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-right:.06em}
+.lead{color:var(--ink-2);font-size:17px;max-width:520px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .2s ease,background .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:linear-gradient(135deg,#D9B76E,#B38D45);color:#0D0C0B}
+.btn-primary:hover{background:linear-gradient(135deg,#E8CA88,#C49C52)}
+.btn-ghost{border:1px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.btn svg{width:18px;height:18px}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(247,242,232,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.scrolled{border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:24px;font-weight:600}
+.logo-mark{width:34px;height:34px}
+.nav-links{display:flex;gap:28px;font-size:14px;font-weight:500;color:var(--ink-2)}
+.nav-links a:hover{color:var(--ink)}
+.nav .btn{padding:10px 18px;font-size:14px}
+@media(max-width:820px){.nav-links{display:none}}
+
+/* hero */
+.hero{padding:56px 0 80px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(52px,9vw,96px);margin:18px 0 22px}
+.hero .lead{margin-bottom:32px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-meta{display:flex;gap:28px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.hero-meta strong{display:block;font-family:var(--serif);font-size:34px;font-weight:600;line-height:1}
+.hero-meta span{font-size:13px;color:var(--ink-2)}
+.stars{color:var(--clay);letter-spacing:2px;font-size:14px}
+
+.arch{position:relative;aspect-ratio:4/5;width:100%;max-width:440px;justify-self:end}
+.arch-frame{box-shadow:0 30px 60px -30px rgba(40,30,10,.55);position:absolute;inset:0;border-radius:220px 220px 22px 22px;background:linear-gradient(170deg,#26211A 0%,#17140F 55%,#0F0D0A 100%);overflow:hidden}
+.arch-frame::after{content:"";position:absolute;inset:14px;border-radius:206px 206px 12px 12px;border:1px solid rgba(201,164,92,.55)}
+.arch-glow{position:absolute;width:70%;height:55%;left:15%;top:12%;border-radius:50%;background:radial-gradient(circle,rgba(201,164,92,.28),rgba(201,164,92,0) 70%)}
+.arch-art{position:absolute;left:12%;right:12%;top:14%;bottom:16%;color:#D4B26C}
+.arch-art svg{width:100%;height:100%}
+.logo small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-2);font-weight:600;margin-top:5px;padding-left:1px}
+.logo span{line-height:1;display:flex;flex-direction:column}
+
+/* agendamento */
+.book{background:var(--bg-2)}
+.book-card{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:40px;display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}
+.book-card h2{margin:14px 0 16px}
+.book-steps{display:grid;gap:26px}
+.book-label{font-size:13px;font-weight:700;margin-bottom:10px;display:flex;gap:10px;align-items:center}
+.book-label i{font-style:normal;width:22px;height:22px;border-radius:50%;background:#C9A45C;color:#0D0C0B;display:grid;place-items:center;font-size:11px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:9px 15px;font:500 14px var(--sans);color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.chip:hover{border-color:var(--clay)}
+.chip[aria-pressed="true"]{background:#C9A45C;border-color:#C9A45C;color:#0D0C0B}
+.chip small{display:block;font-size:11px;opacity:.7}
+.chip.day{text-align:center;min-width:64px;line-height:1.25}
+.book input{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:14px;padding:14px 16px;font:500 16px var(--sans);color:var(--ink)}
+.book input:focus{outline:2px solid var(--clay);outline-offset:1px}
+.book-send{justify-content:center;width:100%;background:#1F7A4D}
+.book-send:hover{background:#17603C}
+.book-send[aria-disabled="true"]{opacity:.45;pointer-events:none}
+.book-note{font-size:13px;color:var(--ink-2);margin-top:10px;text-align:center}
+@media(max-width:900px){.book-card{grid-template-columns:1fr;gap:28px;padding:28px 22px}}
+.arch-caption{position:absolute;left:0;right:0;bottom:46px;text-align:center;color:#C9A45C;font-size:12px;letter-spacing:.28em;text-transform:uppercase;font-weight:600}
+.arch-badge{position:absolute;left:-28px;bottom:70px;background:var(--paper);border-radius:16px;padding:16px 18px;box-shadow:0 18px 40px -16px rgba(60,45,20,.35);display:flex;gap:12px;align-items:center;max-width:230px}
+.arch-badge svg{width:34px;height:34px;flex:none;color:var(--clay)}
+.arch-badge b{display:block;font-size:14px}
+.arch-badge small{font-size:12px;color:var(--ink-2)}
+.leaf{position:absolute;right:-18px;top:30px;width:90px;color:var(--sage);opacity:.9}
+@media(max-width:900px){
+  .hero{padding:32px 0 64px}
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .arch{justify-self:center;max-width:340px}
+  .arch-badge{left:-12px;bottom:-24px}
+  .arch-caption{display:none}
+}
+
+/* faixa */
+.strip{background:linear-gradient(90deg,#B38D45,#D9B76E,#B38D45);color:#0D0C0B;padding:18px 0;overflow:hidden;white-space:nowrap}
+.strip-track{display:inline-flex;gap:40px;animation:roll 30s linear infinite;font-family:var(--serif);font-size:24px;font-style:italic}
+.strip-track span::after{content:"✦";font-style:normal;font-size:14px;margin-left:40px;color:#0D0C0B;opacity:.55;vertical-align:middle}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.strip-track{animation:none}}
+
+section{padding:96px 0;scroll-margin-top:68px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:48px;flex-wrap:wrap}
+.sec-head .lead{max-width:420px}
+
+/* serviços */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;transition:transform .25s ease,border-color .25s ease}
+.svc:hover{transform:translateY(-4px);border-color:var(--clay)}
+.svc-icon{width:46px;height:46px;border-radius:50%;background:var(--bg-2);display:grid;place-items:center;color:var(--clay);margin-bottom:22px}
+.svc-icon svg{width:22px;height:22px}
+.svc h3{font-size:28px;margin-bottom:10px}
+.svc p{color:var(--ink-2);font-size:15px;margin-bottom:16px}
+.svc ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.svc li{font-size:12.5px;padding:5px 11px;border-radius:999px;background:var(--bg);color:var(--ink-2)}
+.svc.feature{grid-column:span 1;background:linear-gradient(150deg,#D9B76E,#A8823D);border-color:#C9A45C;color:#0D0C0B}
+.svc.feature p{color:rgba(13,12,11,.78)}
+.svc.feature .svc-icon{background:rgba(13,12,11,.12);color:#0D0C0B}
+.svc.feature li{background:rgba(13,12,11,.12);color:#0D0C0B}
+@media(max-width:900px){.services{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.services{grid-template-columns:1fr}}
+
+/* noiva */
+.bride{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.bride-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.bride-visual{position:relative;aspect-ratio:1;max-width:440px;width:100%}
+.ring{position:absolute;border-radius:50%;border:1px solid var(--clay)}
+.ring.r1{inset:0}
+.ring.r2{inset:10%;border-color:var(--line)}
+.ring.r3{inset:22%;background:linear-gradient(160deg,#2A241B,#15120E);border:none}
+.bride-visual .center{position:absolute;inset:22%;display:grid;place-items:center;text-align:center;font-family:var(--serif)}
+.bride-visual .center em{font-size:clamp(40px,6vw,58px);color:#D4B26C;line-height:1}
+.bride-visual .center small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#A39A8E;margin-top:10px}
+.bride-steps{list-style:none;margin:30px 0 34px;display:grid;gap:4px}
+.bride-steps li{display:flex;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.bride-steps li:last-child{border-bottom:none}
+.bride-steps b{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--clay);min-width:34px}
+.bride-steps strong{display:block;font-size:16px}
+.bride-steps span{color:var(--ink-2);font-size:14.5px}
+@media(max-width:900px){.bride-grid{grid-template-columns:1fr;gap:40px}.bride-visual{max-width:300px;margin:0 auto}}
+
+/* equipe */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.member{border-radius:var(--radius);overflow:hidden;background:var(--paper);border:1px solid var(--line)}
+.member-photo{aspect-ratio:1;display:grid;place-items:center;font-family:var(--serif);font-size:64px;font-style:italic;color:#C9A45C;border-bottom:1px solid var(--line)}
+.member:nth-child(1) .member-photo{background:linear-gradient(160deg,#2B251C,#14110D)}
+.member:nth-child(2) .member-photo{background:linear-gradient(160deg,#241F18,#100E0B)}
+.member:nth-child(3) .member-photo{background:linear-gradient(160deg,#2B251C,#14110D)}
+.member:nth-child(4) .member-photo{background:linear-gradient(160deg,#241F18,#100E0B)}
+.member-info{padding:18px 18px 20px}
+.member-info h3{font-size:24px}
+.member-info p{font-size:13.5px;color:var(--ink-2)}
+@media(max-width:900px){.team{grid-template-columns:1fr 1fr}}
+
+/* depoimentos */
+.reviews{background:#14120F;color:#F2ECE2;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.reviews .eyebrow{color:#C9A45C}
+.reviews .stars{color:#C9A45C}
+.reviews .lead{color:rgba(251,248,243,.7)}
+.rating-big{display:flex;align-items:center;gap:16px}
+.rating-big strong{font-family:var(--serif);font-size:72px;font-weight:500;line-height:1}
+.rating-big .stars{color:#C9A45C;font-size:18px}
+.rating-big small{display:block;color:rgba(251,248,243,.65);font-size:13px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.quote{border:1px solid rgba(201,164,92,.25);border-radius:var(--radius);padding:28px 26px;display:flex;flex-direction:column;gap:18px}
+.quote p{font-family:var(--serif);font-size:23px;line-height:1.3}
+.quote span{font-size:13px;color:rgba(251,248,243,.6);margin-top:auto}
+@media(max-width:900px){.quotes{grid-template-columns:1fr}}
+
+/* visita */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:32px}
+.card h3{font-size:30px;margin-bottom:20px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.hours li:last-child{border-bottom:none}
+.hours .closed{color:var(--ink-2)}
+.hours .today{font-weight:700;color:var(--clay-dark)}
+.contact-line{display:flex;gap:14px;align-items:flex-start;padding:12px 0}
+.contact-line svg{width:20px;height:20px;color:var(--clay);flex:none;margin-top:3px}
+.contact-line small{display:block;color:var(--ink-2);font-size:13px}
+.map{margin-top:20px;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10;background:var(--bg-2)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.4) sepia(.2)}
+.card .btn{margin-top:18px}
+@media(max-width:900px){.visit-grid{grid-template-columns:1fr}}
+
+/* cta final */
+.final{text-align:center;padding:110px 0}
+.final h2{font-size:clamp(42px,8vw,80px);margin:16px 0 30px}
+.final .hero-ctas{justify-content:center}
+
+footer{border-top:1px solid var(--line);padding:30px 0 100px;font-size:13px;color:var(--ink-2)}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* botão fixo celular */
+.sticky-call{transition:opacity .3s;display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:30;justify-content:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.6)}
+@media(max-width:700px){.sticky-call{display:flex}footer{padding-bottom:110px}}
+
+/* animação de entrada */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"Espaço Único Cabelo & Cia","telephone":"+55 11 4035-3312",
+"address":{"@type":"PostalAddress","streetAddress":"R. Voluntário Antônio Rodrigues Moreira, 168","addressLocality":"Bragança Paulista","addressRegion":"SP","postalCode":"12910-100","addressCountry":"BR"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"19:30"}],
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"113"}}
+</script>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Espaço Único">
+      <svg class="logo-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <path d="M8 36V18a12 12 0 0 1 24 0v18" stroke="#C9A45C" stroke-width="1.6"/>
+        <path d="M13 36V19a7 7 0 0 1 14 0v17" stroke="#14120F" stroke-width="1.2"/>
+        <circle cx="20" cy="22" r="1.8" fill="#C9A45C"/>
+      </svg>
+      <span>Espaço Único<small>Cabelo &amp; Cia</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#servicos">Serviços</a>
+      <a href="#agendar">Agendar</a>
+      <a href="#noiva">Dia da Noiva</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#visite">Visite</a>
+    </nav>
+    <a href="#agendar" class="btn btn-primary">Agendar</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Salão de beleza · Jardim Recreio</span>
+      <h1>Beleza feita<br>com <em>carinho</em>,<br>do seu jeito.</h1>
+      <p class="lead">Há mais de 10 anos cuidando de cabelos, unhas, sobrancelhas e de noivas em Bragança Paulista. Um lugar para você se sentir em casa e sair se sentindo única.</p>
+      <div class="hero-ctas">
+        <a href="#agendar" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Agendar horário
+        </a>
+        <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>4,9</strong><span class="stars">★★★★★</span><br><span>no Google</span></div>
+        <div><strong>110+</strong><span>avaliações de<br>clientes</span></div>
+        <div><strong>10+</strong><span>anos de<br>história</span></div>
+      </div>
+    </div>
+
+    <div class="arch reveal" aria-hidden="true">
+      <div class="arch-frame">
+        <div class="arch-glow"></div>
+        <div class="arch-art">
+          <svg viewBox="0 0 200 260" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <!-- espelho -->
+            <ellipse cx="100" cy="92" rx="52" ry="70"/>
+            <ellipse cx="100" cy="92" rx="44" ry="62" stroke-width="1" opacity=".6"/>
+            <path d="M74 60c6-14 18-22 30-24" stroke-width="1" opacity=".7"/>
+            <path d="M100 162v14M84 176h32"/>
+            <!-- bancada -->
+            <path d="M22 196h156"/>
+            <path d="M30 196v52M170 196v52" opacity=".5"/>
+            <!-- vaso com ramos -->
+            <path d="M40 196c-2-12 2-22 8-26h12c6 4 10 14 8 26"/>
+            <path d="M54 170c0-20-4-36-14-50M54 170c2-18 8-30 18-40M54 170c-1-14-8-24-18-28"/>
+            <path d="M40 120c-6 2-10 8-10 14 7-1 11-6 10-14zM72 130c6-1 11 3 13 9-7 1-12-3-13-9zM36 142c-6-1-11 2-13 8 6 1 11-2 13-8z" fill="currentColor" fill-opacity=".25"/>
+            <!-- frascos -->
+            <rect x="128" y="174" width="14" height="22" rx="3"/>
+            <path d="M132 174v-6h6v6"/>
+            <rect x="148" y="180" width="12" height="16" rx="6"/>
+            <!-- tesoura -->
+            <circle cx="92" cy="222" r="6"/><circle cx="108" cy="222" r="6"/>
+            <path d="M96 217l26-18M104 217l-26-18"/>
+          </svg>
+        </div>
+        <div class="arch-caption">Espaço Único</div>
+      </div>
+      <svg class="leaf" viewBox="0 0 90 140" fill="none" stroke="currentColor" stroke-width="1.3">
+        <path d="M45 138C45 90 44 50 46 4"/>
+        <path d="M45 110c-14-4-26-16-30-32 16 2 28 14 30 32z"/>
+        <path d="M45 84c14-4 26-16 30-32-16 2-28 14-30 32z"/>
+        <path d="M45 58c-12-4-22-14-25-28 14 2 24 12 25 28z"/>
+        <path d="M46 34c10-4 18-12 20-24-12 2-19 10-20 24z"/>
+      </svg>
+      <div class="arch-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.4-9.3-9A5.4 5.4 0 0 1 12 6.6 5.4 5.4 0 0 1 21.3 12C19 16.6 12 21 12 21z"/></svg>
+        <div><b>Dia da Noiva</b><small>Cabelo, maquiagem e unhas para você e suas madrinhas</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="strip-track">
+    <span>Corte & Coloração</span><span>Escova</span><span>Manicure & Pedicure</span><span>Design de Sobrancelhas</span><span>Maquiagem</span><span>Dia da Noiva</span>
+    <span>Corte & Coloração</span><span>Escova</span><span>Manicure & Pedicure</span><span>Design de Sobrancelhas</span><span>Maquiagem</span><span>Dia da Noiva</span>
+  </div>
+</div>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Nossos serviços</span>
+        <h2>Tudo o que você precisa,<br>em <em>um só lugar</em>.</h2>
+      </div>
+      <p class="lead">Do corte do dia a dia ao dia mais especial da sua vida, nossa equipe cuida de cada detalhe.</p>
+    </div>
+
+    <div class="services">
+      <article class="svc reveal">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div>
+        <h3>Cabelo</h3>
+        <p>Cortes, cor e tratamentos pensados para o seu tipo de fio e o seu estilo.</p>
+        <ul><li>Corte feminino</li><li>Corte masculino</li><li>Coloração</li><li>Mechas</li><li>Hidratação</li></ul>
+      </article>
+      <article class="svc reveal">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 18c3-1 6-4 8-8s5-6 8-6c0 3-2 6-6 8s-7 5-8 8"/><path d="M4 18c0 1 1 2 2 2"/></svg></div>
+        <h3>Escova</h3>
+        <p>Aquela lavagem caprichada e uma escova impecável, com acabamento que dura.</p>
+        <ul><li>Lavagem</li><li>Escova</li><li>Babyliss</li></ul>
+      </article>
+      <article class="svc reveal">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="3" width="8" height="12" rx="4"/><path d="M8 11h8M12 15v6"/></svg></div>
+        <h3>Unhas</h3>
+        <p>Manicure e pedicure com cuidado, higiene e esmaltação perfeita.</p>
+        <ul><li>Manicure</li><li>Pedicure</li><li>Esmaltação</li></ul>
+      </article>
+      <article class="svc reveal">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 13c4-5 9-6 14-4 2 .8 4 2 6 4"/><path d="M5 17c3 1 6 1 9 0"/></svg></div>
+        <h3>Sobrancelhas</h3>
+        <p>Design que respeita o formato do seu rosto e valoriza o seu olhar.</p>
+        <ul><li>Design</li><li>Henna</li></ul>
+      </article>
+      <article class="svc reveal">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v4M9 7h6l-1 14h-4z"/></svg></div>
+        <h3>Maquiagem</h3>
+        <p>Make para festas, eventos e formaturas, do natural ao marcante.</p>
+        <ul><li>Social</li><li>Festas</li><li>Madrinhas</li></ul>
+      </article>
+      <article class="svc feature reveal">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="14" r="6"/><path d="m9 5 3-3 3 3-3 3z"/></svg></div>
+        <h3>Dia da Noiva</h3>
+        <p>Um dia inteiro só seu, com a equipe completa cuidando de você e de quem você ama.</p>
+        <ul><li>Noiva</li><li>Madrinhas</li><li>Daminhas</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- AGENDAMENTO -->
+<section id="agendar" class="book">
+  <div class="wrap">
+    <div class="book-card reveal">
+      <div>
+        <span class="eyebrow">Agendamento</span>
+        <h2>Agende em<br><em>30 segundos</em>.</h2>
+        <p class="lead">Escolha o serviço, o dia e o período. A mensagem chega pronta no nosso WhatsApp, e a gente confirma o horário com você.</p>
+      </div>
+      <form class="book-steps" id="bookForm" onsubmit="return false">
+        <div>
+          <div class="book-label"><i>1</i>Qual serviço?</div>
+          <div class="chips" id="bkSvc" data-multi>
+            <button type="button" class="chip">Corte</button>
+            <button type="button" class="chip">Coloração / mechas</button>
+            <button type="button" class="chip">Escova</button>
+            <button type="button" class="chip">Manicure</button>
+            <button type="button" class="chip">Pedicure</button>
+            <button type="button" class="chip">Sobrancelha</button>
+            <button type="button" class="chip">Maquiagem</button>
+            <button type="button" class="chip">Dia da Noiva</button>
+          </div>
+        </div>
+        <div>
+          <div class="book-label"><i>2</i>Qual dia?</div>
+          <div class="chips" id="bkDay"></div>
+        </div>
+        <div>
+          <div class="book-label"><i>3</i>Qual período?</div>
+          <div class="chips" id="bkPer">
+            <button type="button" class="chip">Manhã</button>
+            <button type="button" class="chip">Tarde</button>
+            <button type="button" class="chip">Fim de tarde</button>
+          </div>
+        </div>
+        <div>
+          <div class="book-label"><i>4</i>Seu nome</div>
+          <input id="bkName" type="text" placeholder="Como podemos te chamar?" autocomplete="given-name">
+        </div>
+        <div>
+          <a id="bkSend" class="btn btn-primary book-send" aria-disabled="true" target="_blank" rel="noopener" href="#">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg>
+            Enviar pelo WhatsApp
+          </a>
+          <p class="book-note" id="bkHint">Escolha serviço, dia e período para continuar.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- DIA DA NOIVA -->
+<section id="noiva" class="bride">
+  <div class="wrap bride-grid">
+    <div class="bride-visual reveal" aria-hidden="true">
+      <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+      <div class="center"><div><em>o seu<br>grande dia</em><small>Dia da Noiva</small></div></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Dia da Noiva</span>
+      <h2>Você só precisa<br><em>chegar</em>. O resto é com a gente.</h2>
+      <ol class="bride-steps">
+        <li><b>01</b><div><strong>Conversa antes do dia</strong><span>Entendemos o seu estilo, o vestido e o penteado dos seus sonhos.</span></div></li>
+        <li><b>02</b><div><strong>Cabelo, make e unhas</strong><span>Toda a equipe dedicada a você, sem pressa e com muito cuidado.</span></div></li>
+        <li><b>03</b><div><strong>Madrinhas e daminhas</strong><span>Traga quem você ama para se arrumar junto e viver esse momento.</span></div></li>
+        <li><b>04</b><div><strong>Conforto o dia todo</strong><span>Um ambiente acolhedor e lanchinhos para você relaxar antes do sim.</span></div></li>
+      </ol>
+      <a href="tel:+551140353312" class="btn btn-primary">Reservar a data</a>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPE -->
+<section id="equipe">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Nossa equipe</span>
+        <h2>Gente que <em>ama</em><br>o que faz.</h2>
+      </div>
+      <p class="lead">Profissionais que nossas clientes conhecem pelo nome, e que voltam a procurar ano após ano.</p>
+    </div>
+    <div class="team">
+      <div class="member reveal"><div class="member-photo">D</div><div class="member-info"><h3>Diego</h3><p>Cabelo, corte e coloração</p></div></div>
+      <div class="member reveal"><div class="member-photo">É</div><div class="member-info"><h3>Édipo</h3><p>Sobrancelhas e maquiagem</p></div></div>
+      <div class="member reveal"><div class="member-photo">M</div><div class="member-info"><h3>Marcela</h3><p>Lavagem e escova</p></div></div>
+      <div class="member reveal"><div class="member-photo">A</div><div class="member-info"><h3>Ana Paula &amp; Érika</h3><p>Manicure e pedicure</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Quem conhece, recomenda</span>
+        <h2>O que dizem<br>nossas clientes.</h2>
+      </div>
+      <div class="rating-big">
+        <strong>4,9</strong>
+        <div><span class="stars">★★★★★</span><small>Mais de 110 avaliações no Google</small></div>
+      </div>
+    </div>
+    <div class="quotes">
+      <div class="quote reveal"><p>“Melhor lugar para fazer seu dia de noiva e cuidar de seus cabelos e unhas.”</p><span>Cliente · Avaliação no Google</span></div>
+      <div class="quote reveal"><p>“Frequento há 3 anos e sempre me trataram muito bem.”</p><span>Cliente · Avaliação no Google</span></div>
+      <div class="quote reveal"><p>“Melhor salão da vida! Sempre um arraso ir lá.”</p><span>Cliente · Avaliação no Google</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISITE -->
+<section id="visite">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Visite o salão</span>
+        <h2>Esperamos<br>por <em>você</em>.</h2>
+      </div>
+    </div>
+    <div class="visit-grid">
+      <div class="card reveal">
+        <h3>Horários</h3>
+        <ul class="hours" id="hours">
+          <li data-d="1"><span>Segunda</span><span class="closed">Fechado</span></li>
+          <li data-d="2"><span>Terça</span><span>9h às 19h30</span></li>
+          <li data-d="3"><span>Quarta</span><span>9h às 19h30</span></li>
+          <li data-d="4"><span>Quinta</span><span>9h às 19h30</span></li>
+          <li data-d="5"><span>Sexta</span><span>9h às 19h30</span></li>
+          <li data-d="6"><span>Sábado</span><span>9h às 19h30</span></li>
+          <li data-d="0"><span>Domingo</span><span class="closed">Fechado</span></li>
+        </ul>
+      </div>
+      <div class="card reveal">
+        <h3>Como chegar</h3>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div>R. Voluntário Antônio Rodrigues Moreira, 168<small>Jardim Recreio · Bragança Paulista, SP</small></div>
+        </div>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          <div><a href="tel:+551140353312">(11) 4035-3312</a><small>Ligue para agendar</small></div>
+        </div>
+        <div class="map">
+          <iframe loading="lazy" title="Mapa do Espaço Único" src="https://www.google.com/maps?q=R.+Volunt%C3%A1rio+Ant%C3%B4nio+Rodrigues+Moreira,+168+-+Jardim+Recreio,+Bragan%C3%A7a+Paulista+-+SP&output=embed"></iframe>
+        </div>
+        <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Espa%C3%A7o+%C3%9Anico+R.+Volunt%C3%A1rio+Ant%C3%B4nio+Rodrigues+Moreira+168+Bragan%C3%A7a+Paulista">Abrir no Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap reveal">
+    <span class="eyebrow">Seu momento</span>
+    <h2>Que tal se sentir<br><em>única</em> hoje?</h2>
+    <div class="hero-ctas">
+      <a href="tel:+551140353312" class="btn btn-primary">Agendar horário</a>
+      <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="y"></span> Espaço Único · Salão de Beleza em Bragança Paulista</span>
+    <span>R. Voluntário Antônio Rodrigues Moreira, 168 · Jardim Recreio</span>
+  </div>
+</footer>
+
+<a href="#agendar" class="btn btn-primary sticky-call" id="stickyBtn">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+  Agendar horário
+</a>
+
+<script>
+// Número do WhatsApp do salão (só números, com 55 + DDD)
+var WHATSAPP='551140353312';
+(function(){
+  var dias=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+  var box=document.getElementById('bkDay'),t=new Date(),n=0,i=0;
+  while(n<6&&i<14){var d=new Date(t);d.setDate(t.getDate()+i);var w=d.getDay();
+    if(w>=2&&w<=6){var b=document.createElement('button');b.type='button';b.className='chip day';
+      var lbl=i===0?'Hoje':i===1?'Amanhã':dias[w];
+      b.innerHTML=lbl+'<small>'+String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'</small>';
+      b.dataset.v=(i<2?lbl.toLowerCase()+' ':'')+(i<2?'('+dias[w]+') ':dias[w]+' ')+String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0');
+      box.appendChild(b);n++}i++}
+  document.querySelectorAll('#bookForm .chips').forEach(function(g){
+    g.addEventListener('click',function(e){var c=e.target.closest('.chip');if(!c)return;
+      if(g.hasAttribute('data-multi')){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true')}
+      else{g.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed','false')});c.setAttribute('aria-pressed','true')}
+      upd()})});
+  document.getElementById('bkName').addEventListener('input',upd);
+  function pick(id){return Array.prototype.map.call(document.querySelectorAll('#'+id+' [aria-pressed="true"]'),function(c){return c.dataset.v||c.textContent.trim()})}
+  function upd(){var s=pick('bkSvc'),d=pick('bkDay'),p=pick('bkPer'),nm=document.getElementById('bkName').value.trim();
+    var ok=s.length&&d.length&&p.length,a=document.getElementById('bkSend');
+    a.setAttribute('aria-disabled',ok?'false':'true');
+    document.getElementById('bkHint').textContent=ok?'Abre o WhatsApp com a mensagem pronta.':'Escolha serviço, dia e período para continuar.';
+    var msg='Olá, Espaço Único! '+(nm?'Aqui é '+nm+'. ':'')+'Gostaria de agendar: '+s.join(', ')+'. Dia: '+d[0]+', período: '+(p[0]||'').toLowerCase()+'. Tem horário?';
+    a.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg)}
+})();
+(function(){var st=document.getElementById('stickyBtn'),bk=document.getElementById('agendar');
+if('IntersectionObserver' in window){new IntersectionObserver(function(e){st.style.opacity=e[0].isIntersecting?'0':'1';st.style.pointerEvents=e[0].isIntersecting?'none':'auto'},{threshold:.15}).observe(bk)}})();
+document.getElementById('y').textContent=new Date().getFullYear();
+var d=new Date().getDay();
+var li=document.querySelector('#hours li[data-d="'+d+'"]');
+if(li){li.classList.add('today');li.firstElementChild.textContent+=' (hoje)';}
+var h=document.querySelector('header');
+addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>10)},{passive:true});
+var els=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  els.forEach(function(el){io.observe(el)});
+}else{els.forEach(function(el){el.classList.add('in')})}
+</script>
+</body>
+</html>
